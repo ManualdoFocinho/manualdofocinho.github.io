@@ -39,6 +39,19 @@ function assertNonEmptyString(value, label) {
   return value.trim();
 }
 
+function hasExactPathCasing(resolvedRoot, relativePath) {
+  const segments = relativePath.split(path.sep).filter(Boolean);
+  let current = resolvedRoot;
+  for (const segment of segments) {
+    const entries = fs.readdirSync(current);
+    if (!entries.includes(segment)) {
+      return false;
+    }
+    current = path.join(current, segment);
+  }
+  return true;
+}
+
 function assertLocalAssetExists(relativePath, label, rootDir) {
   if (typeof relativePath !== "string") {
     throw new Error(`Invalid ${label}: expected a string`);
@@ -55,7 +68,14 @@ function assertLocalAssetExists(relativePath, label, rootDir) {
   if (!fs.existsSync(fullPath)) {
     throw new Error(`Invalid ${label}: file not found at ${trimmed}`);
   }
-  return trimmed.replace(/\\/g, "/");
+  if (!fs.statSync(fullPath).isFile()) {
+    throw new Error(`Invalid ${label}: expected a file at ${trimmed}`);
+  }
+  const normalizedRel = path.relative(resolvedRoot, fullPath);
+  if (!hasExactPathCasing(resolvedRoot, normalizedRel)) {
+    throw new Error(`Invalid ${label}: exact case mismatch at ${trimmed}`);
+  }
+  return normalizedRel.replace(/\\/g, "/");
 }
 
 /**

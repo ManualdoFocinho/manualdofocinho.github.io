@@ -114,6 +114,26 @@ test("validateProducts rejects invalid slugs, pets, counts, URLs, relatedSlugs, 
       () => validateProducts([makeValidProduct({ image: "assets/images/missing.webp" })], tmpDir),
       /image/i
     );
+
+    const imagesDir = path.join(tmpDir, "assets", "images");
+    fs.mkdirSync(imagesDir, { recursive: true });
+    fs.writeFileSync(path.join(imagesDir, "pic.webp"), "stub");
+
+    assert.throws(
+      () => validateProducts([makeValidProduct({ image: "assets/images" })], tmpDir),
+      /file/i
+    );
+
+    assert.throws(
+      () => validateProducts([makeValidProduct({ image: "assets/images/Pic.webp" })], tmpDir),
+      /exact|case/i
+    );
+
+    const normalizedPic = validateProducts(
+      [makeValidProduct({ image: "./assets/images/pic.webp" })],
+      tmpDir
+    );
+    assert.equal(normalizedPic[0].image, "assets/images/pic.webp");
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
