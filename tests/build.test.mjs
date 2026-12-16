@@ -61,17 +61,17 @@ test("buildSite generates static pages, excludes unpublished entries, and exclud
     assert.equal(fs.existsSync(path.join(dir, "sobre", "index.html")), true);
     assert.equal(fs.existsSync(path.join(dir, "404.html")), true);
     assert.equal(fs.existsSync(path.join(dir, "robots.txt")), true);
-    assert.equal(fs.existsSync(path.join(dir, "item-ativo", "index.html")), true);
-    assert.equal(fs.existsSync(path.join(dir, "item-pendente", "index.html")), true);
-    assert.equal(fs.existsSync(path.join(dir, "item-rascunho", "index.html")), false);
+    assert.equal(fs.existsSync(path.join(dir, "products", "item-ativo", "index.html")), true);
+    assert.equal(fs.existsSync(path.join(dir, "products", "item-pendente", "index.html")), true);
+    assert.equal(fs.existsSync(path.join(dir, "products", "item-rascunho", "index.html")), false);
 
     const home = fs.readFileSync(path.join(dir, "index.html"), "utf8");
-    assert.ok(home.includes("item-ativo"));
-    assert.ok(home.includes("item-pendente"));
+    assert.ok(home.includes("/products/item-ativo/"));
+    assert.ok(home.includes("/products/item-pendente/"));
     assert.equal(home.includes("item-rascunho"), false);
 
     const sitemap = fs.readFileSync(path.join(dir, "sitemap.xml"), "utf8");
-    assert.ok(sitemap.includes("/item-ativo/"));
+    assert.ok(sitemap.includes("/products/item-ativo/"));
     assert.equal(sitemap.includes("item-pendente"), false);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
@@ -86,7 +86,7 @@ test("buildSite removes stale generated slug directories when products are unpub
 
   try {
     buildSite({ rootDir: dir });
-    assert.equal(fs.existsSync(path.join(dir, "item-dois", "index.html")), true);
+    assert.equal(fs.existsSync(path.join(dir, "products", "item-dois", "index.html")), true);
 
     fs.writeFileSync(
       path.join(dir, "data", "products.json"),
@@ -95,7 +95,8 @@ test("buildSite removes stale generated slug directories when products are unpub
 
     const second = buildSite({ rootDir: dir });
     assert.deepEqual(second.removedSlugs, ["item-dois"]);
-    assert.equal(fs.existsSync(path.join(dir, "item-dois")), false);
+    assert.equal(fs.existsSync(path.join(dir, "products", "item-dois")), false);
+    assert.equal(fs.existsSync(path.join(dir, "products", "item-um", "index.html")), true);
     assert.equal(fs.existsSync(path.join(dir, "assets")), true);
     assert.equal(fs.existsSync(path.join(dir, "data")), true);
   } finally {

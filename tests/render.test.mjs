@@ -78,7 +78,7 @@ test("renderProductPage escapes XSS payloads and handles pending amazonUrl + emp
   assert.ok(html.includes(`<meta name="twitter:card" content="summary">`));
   assert.ok(html.includes(`class="media-placeholder"`));
   assert.equal(html.includes("<img "), false);
-  assert.ok(html.includes("bebedouro-automatico"));
+  assert.ok(html.includes(`href="/products/bebedouro-automatico/"`));
 });
 
 test("renderProductPage renders active Amazon CTA, disclosure, and og:image when set", () => {
@@ -88,6 +88,8 @@ test("renderProductPage renders active Amazon CTA, disclosure, and og:image when
   });
   const html = renderProductPage(baseSite, prod, [prod]);
 
+  assert.ok(html.includes(`<link rel="canonical" href="https://manualdofocinho.github.io/products/comedouro-lento/">`));
+  assert.ok(html.includes(`<meta property="og:url" content="https://manualdofocinho.github.io/products/comedouro-lento/">`));
   assert.equal(html.includes(`name="robots" content="noindex"`), false);
   assert.ok(html.includes(`href="https://www.amazon.com.br/dp/B099999999?tag=manual-20"`));
   assert.ok(html.includes(`rel="sponsored noopener noreferrer"`));
@@ -119,6 +121,8 @@ test("renderHomePage includes pet and category filters and product card attribut
   ];
   const html = renderHomePage(baseSite, products);
 
+  assert.ok(html.includes(`href="/products/comedouro-lento/"`));
+  assert.ok(html.includes(`href="/products/bebedouro-automatico/"`));
   assert.ok(html.includes(`data-filter-pet="todos"`));
   assert.ok(html.includes(`data-filter-pet="caes"`));
   assert.ok(html.includes(`data-filter-pet="gatos"`));
@@ -146,7 +150,7 @@ test("renderSitemapXml excludes products with empty amazonUrl and renderRobotsTx
   const xml = renderSitemapXml(baseSite, products);
   assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/</loc>"));
   assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/sobre/</loc>"));
-  assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/comedouro-elevado/</loc>"));
+  assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/products/comedouro-elevado/</loc>"));
   assert.equal(xml.includes("comedouro-lento"), false);
 
   const robots = renderRobotsTxt(baseSite);

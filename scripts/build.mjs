@@ -55,6 +55,7 @@ export function buildSite({ rootDir }) {
   const previousSlugs = readPreviousManifest(manifestPath);
   const removedSlugs = [];
 
+  const productsRoot = path.join(resolvedRoot, "products");
   for (const oldSlug of previousSlugs) {
     if (
       typeof oldSlug === "string" &&
@@ -62,8 +63,8 @@ export function buildSite({ rootDir }) {
       !builtSet.has(oldSlug) &&
       !RESERVED_SLUGS.has(oldSlug)
     ) {
-      const targetDir = path.resolve(resolvedRoot, oldSlug);
-      if (targetDir.startsWith(resolvedRoot + path.sep) && fs.existsSync(targetDir)) {
+      const targetDir = path.resolve(productsRoot, oldSlug);
+      if (targetDir.startsWith(productsRoot + path.sep) && fs.existsSync(targetDir)) {
         fs.rmSync(targetDir, { recursive: true, force: true });
         removedSlugs.push(oldSlug);
       }
@@ -81,7 +82,7 @@ export function buildSite({ rootDir }) {
 
   for (const product of activeProducts) {
     writeTextFile(
-      path.join(resolvedRoot, product.slug, "index.html"),
+      path.join(productsRoot, product.slug, "index.html"),
       renderProductPage(site, product, activeProducts)
     );
   }

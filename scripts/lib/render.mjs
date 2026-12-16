@@ -6,6 +6,10 @@ const PET_LABELS = {
 
 const PAW_SVG = `<svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8.35 3c1.18-.17 2.43 1.12 2.79 2.9.36 1.77-.29 3.35-1.47 3.53-1.18.18-2.43-1.12-2.79-2.89-.37-1.77.29-3.36 1.47-3.54m7.3 0c1.18.18 1.84 1.77 1.47 3.54-.36 1.77-1.61 3.07-2.79 2.89-1.18-.18-1.83-1.76-1.47-3.53.36-1.78 1.61-3.07 2.79-2.9M3.52 7.57c1.09-.46 2.66.49 3.5 2.13.84 1.64.64 3.34-.45 3.81-1.09.46-2.66-.49-3.5-2.13-.84-1.64-.64-3.34.45-3.81m16.96 0c1.09.47 1.29 2.17.45 3.81-.84 1.64-2.41 2.59-3.5 2.13-1.09-.47-1.29-2.17-.45-3.81.84-1.64 2.41-2.59 3.5-2.13M12 11.2c2.77 0 5.48 2.18 6.08 4.86.44 1.98-.52 3.94-2.58 3.94-1.29 0-2.16-.58-3.5-.58s-2.21.58-3.5.58c-2.06 0-3.02-1.96-2.58-3.94.6-2.68 3.31-4.86 6.08-4.86Z"/></svg>`;
 
+function productPath(slug) {
+  return `/products/${slug}/`;
+}
+
 /**
  * Escapes HTML and XML special characters.
  * @param {unknown} value
@@ -189,7 +193,7 @@ export function renderHomePage(site, activeProducts) {
     .map(
       (product) => `
       <article class="product-card" data-pet="${escapeHtml(product.pet)}" data-category="${escapeHtml(product.category)}">
-        <a class="product-card__link" href="/${escapeHtml(product.slug)}/">
+        <a class="product-card__link" href="${escapeHtml(productPath(product.slug))}">
           ${renderMediaFrame(product, true)}
           <div class="product-card__body">
             <span class="pill-tag">${escapeHtml(formatPetLabel(product.pet))} • ${escapeHtml(product.category)}</span>
@@ -295,7 +299,7 @@ export function renderProductPage(site, product, activeProducts) {
         ${related
           .map(
             (rel) => `
-        <a class="related-card" href="/${escapeHtml(rel.slug)}/">
+        <a class="related-card" href="${escapeHtml(productPath(rel.slug))}">
           <span class="pill-tag">${escapeHtml(formatPetLabel(rel.pet))} • ${escapeHtml(rel.category)}</span>
           <h3>${escapeHtml(rel.title)}</h3>
           <span class="related-card__more">Ver Mini-Guia →</span>
@@ -359,7 +363,7 @@ export function renderProductPage(site, product, activeProducts) {
     site,
     pageTitle: `${product.title} | ${site.siteName}`,
     description: product.metaDescription,
-    canonicalPath: `/${product.slug}/`,
+    canonicalPath: productPath(product.slug),
     imagePath: product.image,
     noindex: !product.amazonUrl,
     bodyClass: "page-guide",
@@ -472,7 +476,7 @@ export function renderSitemapXml(site, activeProducts) {
     `${site.baseUrl}/sobre/`,
     ...activeProducts
       .filter((product) => Boolean(product.amazonUrl))
-      .map((product) => `${site.baseUrl}/${product.slug}/`),
+      .map((product) => `${site.baseUrl}${productPath(product.slug)}`),
   ];
 
   const entries = urls
