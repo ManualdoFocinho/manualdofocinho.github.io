@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manualdofocinho.github.io/sitemap.xml
