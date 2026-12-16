@@ -20,12 +20,12 @@ test("site.json matches expected configuration", () => {
   assert.ok(site.affiliateDisclosure && site.affiliateDisclosure.includes("Amazon"));
 });
 
-test("products.json contains the 4 initial seed products with valid structure", () => {
+test("products.json contains the 10 curated products with images and patalegre-20 links", () => {
   const productsPath = path.join(ROOT, "data", "products.json");
   const products = JSON.parse(fs.readFileSync(productsPath, "utf8"));
 
   assert.equal(Array.isArray(products), true);
-  assert.equal(products.length, 4);
+  assert.equal(products.length, 10);
 
   const slugs = products.map((p) => p.slug);
   assert.deepEqual(slugs, [
@@ -33,6 +33,12 @@ test("products.json contains the 4 initial seed products with valid structure", 
     "comedouro-elevado",
     "bebedouro-automatico",
     "coleira-com-tag",
+    "escova-autolimpante-pet",
+    "limpa-patas-pos-passeio",
+    "rampa-cama-pet",
+    "guia-maos-livres-cachorro",
+    "comedouro-elevado-porcelana-gato",
+    "cama-gato-janela1",
   ]);
 
   for (const product of products) {
@@ -41,13 +47,15 @@ test("products.json contains the 4 initial seed products with valid structure", 
     assert.ok(product.metaDescription.length > 20);
     assert.ok(["caes", "gatos", "ambos"].includes(product.pet));
     assert.ok(product.category.length > 2);
-    assert.equal(product.image, "");
+    assert.ok(product.image.startsWith("assets/images/") && product.image.endsWith(".jpg"));
+    assert.equal(fs.existsSync(path.join(ROOT, product.image)), true);
     assert.ok(product.imageAlt.length > 5);
     assert.ok(product.benefits.length >= 3 && product.benefits.length <= 4);
     assert.ok(product.honestTip.length > 10);
     assert.ok(product.howToUse.length > 10);
     assert.ok(product.faqs.length >= 1 && product.faqs.length <= 2);
-    assert.equal(product.amazonUrl, "");
+    assert.ok(product.amazonUrl.startsWith("https://www.amazon.com.br/"));
+    assert.ok(product.amazonUrl.includes("tag=patalegre-20"));
     assert.ok(Array.isArray(product.relatedSlugs) && product.relatedSlugs.length >= 2);
     assert.equal(product.published, true);
   }

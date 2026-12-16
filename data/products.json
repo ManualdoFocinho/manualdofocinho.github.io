@@ -1,32 +1,32 @@
 [
   {
     "slug": "comedouro-lento",
-    "title": "Comedouro Lento: como reduzir a ansiedade na hora da ração",
-    "subtitle": "Ideal para cães que devoram a comida em segundos e acabam tendo engasgos, gases ou estresse pós-refeição.",
-    "metaDescription": "Mini-guia prático do comedouro lento antiansiedade para cães: benefícios reais, ponto de atenção antes de comprar e como adaptar seu pet.",
+    "title": "Tapete Comedouro Lento: como reduzir a ansiedade na hora da ração",
+    "subtitle": "Espalha a ração ou alimento úmido no labirinto para o cão comer devagar, evitar engasgos e gastar energia mental.",
+    "metaDescription": "Mini-guia do tapete comedouro labirinto Pet Games: benefícios contra ansiedade e engasgos, ponto de atenção por focinho e como adaptar seu cão.",
     "pet": "caes",
     "category": "Alimentação",
-    "image": "",
-    "imageAlt": "Cão comendo devagar em um comedouro lento com relevos internos",
+    "image": "assets/images/comedouro-lento.jpg",
+    "imageAlt": "Cão de porte pequeno lambendo alimento úmido em um tapete comedouro lento em formato de labirinto",
     "benefits": [
-      "Desacelera a refeição e diminui o risco de engasgos e vômitos por comer rápido.",
-      "Estimula o faro e o raciocínio, ajudando a gastar energia mental contra o tédio.",
-      "Base antiderrapante evita que o pote fique deslizando pela casa.",
-      "Material fácil de lavar no dia a dia com água e detergente neutro."
+      "Desacelera a refeição e ajuda a evitar engasgos, gases e vômitos por comer rápido.",
+      "Relevos em labirinto mais rasos funcionam bem mesmo para cães de focinho curto.",
+      "Estimula o faro e o raciocínio, reduzindo o tédio quando o pet fica mais tempo em casa.",
+      "Fácil de enxaguar após usar tanto com ração seca quanto com patê ou frutas amassadas."
     ],
-    "honestTip": "Cães braquicefálicos (como Pug, Shih-tzu e Buldogue) têm focinho curto e podem se frustrar com labirintos muito fundos — prefira relevos mais rasos ou tapetes de lamber.",
-    "howToUse": "Nos primeiros 2 dias, coloque apenas metade da porção no comedouro lento para o cão entender o desafio sem desistir. Você também pode intercalar com um pouco de patê ou ração umedecida nos cantos.",
+    "honestTip": "Tapetes flexíveis são ótimos para lamber e explorar, mas se o seu cão costuma roer e destruir potes de plástico ou borracha, observe os primeiros usos e guarde o tapete após a refeição.",
+    "howToUse": "Nos primeiros 2 dias, espalhe apenas metade da porção ou passe uma camada fina de alimento úmido nos canais para o cão entender o desafio sem frustração.",
     "faqs": [
       {
         "question": "Serve para ração seca e alimentação úmida?",
-        "answer": "Sim. Modelos com ranhuras contínuas funcionam bem tanto com grãos secos quanto com alimento úmido ou pasta."
+        "answer": "Sim. Funciona com grãos secos no dia a dia e também com patê, iogurte natural sem açúcar ou ração umedecida nos cantos."
       },
       {
-        "question": "Qual tamanho escolher?",
-        "answer": "Combine a capacidade em ml com a porção diária do seu cão e confira se o diâmetro permite que ele alcance os cantos confortavelmente."
+        "question": "Ajuda cães braquicefálicos (focinho curto)?",
+        "answer": "Sim, justamente por ter canais mais rasos e abertos do que potes fundos, facilitando o alcance sem irritar o focinho."
       }
     ],
-    "amazonUrl": "",
+    "amazonUrl": "https://www.amazon.com.br/Labirinto-Verde-%C3%81gua-Pet-Games-Tapete-Comedouro/dp/B09L3MCXTG?content-id=amzn1.sym.ad70a180-419e-40e7-9bae-dd34c8922b7b&dib=eyJ2IjoiMSJ9.8cECDb2k-PqfUZiBUoAJ_7E1LClcmAPcFQaBSpXspMsJ2TE5523-F2SRNOuJIR0I4mhl9iL5d35ztv4UWH0P73e-EOb0RMB8oLdPkJZkEFWA177N4BwbKLy6fXx6Qoc6eTF94pCvxuEcNdMRCGUTBQ.g22CKrvf65ZTTyKIvHfbNxWNDomC7Qg_kHL2socnyJw&dib_tag=se&pd_rd_r=513da763-a210-40db-8193-c51455d55540&pd_rd_w=ggaY9&pd_rd_wg=inOVF&qid=1785336192&refinements=p_72%3A17833786011&s=pet-products&sr=1-222&xpid=grlxVphlvrggq&th=1&linkCode=ll2&tag=patalegre-20&linkId=58dabc0aa38f01b1a894cb85371bb757&ref_=as_li_ss_tl",
     "relatedSlugs": [
       "comedouro-elevado",
       "bebedouro-automatico"
@@ -35,103 +35,291 @@
   },
   {
     "slug": "comedouro-elevado",
-    "title": "Comedouro Elevado: mais conforto para coluna, pescoço e articulações",
-    "subtitle": "Ajuda cães e gatos a se alimentarem em uma postura mais natural, sem precisar abaixar tanto a cabeça até o chão.",
-    "metaDescription": "Entenda quando o comedouro elevado faz diferença para cães e gatos, como acertar na altura ideal e o que observar antes de comprar.",
-    "pet": "ambos",
+    "title": "Comedouro Elevado Ajustável: mais conforto para coluna e pescoço do cão",
+    "subtitle": "Suporte com regulagem de altura e base antiderrapante para o pet comer em postura natural, sem arrastar a tigela.",
+    "metaDescription": "Guia prático do comedouro elevado ajustável para cães: quando vale a pena, como medir a altura certa e cuidados importantes antes de comprar.",
+    "pet": "caes",
     "category": "Alimentação",
-    "image": "",
-    "imageAlt": "Pet se alimentando confortavelmente em um comedouro elevado ergonômico",
+    "image": "assets/images/comedouro-elevado.jpg",
+    "imageAlt": "Cão de porte grande se alimentando em um comedouro elevado preto com base antiderrapante",
     "benefits": [
-      "Melhora a postura cervical durante as refeições, especialmente em pets idosos ou com artrite.",
-      "Reduz a compressão do esôfago e pode diminuir episódios de refluxo após comer.",
-      "Mantém o pote mais protegido de formigas e da poeira do piso.",
-      "Tigelas removíveis em inox facilitam a higienização e não acumulam odores."
+      "Alivia o esforço no pescoço e nas articulações, principalmente em cães médios, grandes ou idosos.",
+      "Regulagem de altura acompanha o crescimento de filhotes ou diferentes portes.",
+      "Base antiderrapante firme evita que o cão empurre a vasilha pela cozinha.",
+      "Mantém ração e água mais protegidas da poeira do piso e de formigas."
     ],
-    "honestTip": "Para cães de porte grande com histórico de risco de torção gástrica, consulte o veterinário antes de elevar muito o pote. Em gatos, o ideal é uma elevação suave e tigela larga para não encostar os bigodes.",
-    "howToUse": "Meça a altura do chão até o cotovelo ou início do peito do seu pet em pé: a borda do comedouro deve ficar próxima dessa linha, permitindo que ele coma sem curvar o pescoço para baixo nem esticar para cima.",
+    "honestTip": "Para cães de peito muito profundo com predisposição à torção gástrica (como Dogue Alemão ou Pastor), confirme com o veterinário a altura recomendada antes de elevar demais o suporte.",
+    "howToUse": "Meça a distância do chão até a linha do cotovelo ou início do peito do seu cão em pé: ajuste a borda das tigelas próxima dessa altura para ele manter a coluna alinhada.",
     "faqs": [
       {
-        "question": "Qual material de tigela dura mais?",
-        "answer": "O aço inox é o mais indicado porque não risca fácil, não retém cheiro de ração e é simples de esterilizar."
+        "question": "As tigelas saem para lavar?",
+        "answer": "Sim, as cubas removíveis permitem lavar e higienizar após cada refeição sem precisar carregar a estrutura toda."
       },
       {
-        "question": "Gatos realmente se adaptam ao pote elevado?",
-        "answer": "Sim, principalmente modelos levemente inclinados (cerca de 15°) e com bordas baixas para evitar fadiga nos bigodes."
+        "question": "Serve para água e ração ao mesmo tempo?",
+        "answer": "Sim, o formato duplo acomoda água de um lado e ração do outro no mesmo suporte estável."
       }
     ],
-    "amazonUrl": "",
+    "amazonUrl": "https://www.amazon.com.br/Comedouro-Elevado-Grandes-Ajust%C3%A1veis-Antiderrapante/dp/B0GGZY9VQB?pf_rd_r=A4PPHGP815B6PGA1DVRQ&pf_rd_p=a43a02c5-fe2d-4a34-af71-7d62fff70488&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&linkCode=ll2&tag=patalegre-20&linkId=bbbf116a464c654d1b938e3623d0edd6&ref_=as_li_ss_tl",
     "relatedSlugs": [
-      "comedouro-lento",
-      "bebedouro-automatico"
+      "rampa-cama-pet",
+      "comedouro-lento"
     ],
     "published": true
   },
   {
     "slug": "bebedouro-automatico",
-    "title": "Bebedouro Automático: água fresca circulando o dia inteiro sem esquecimento",
-    "subtitle": "Incentiva seu cão ou gato a beber mais água ao manter o fluxo contínuo, filtrado e sempre no nível certo.",
-    "metaDescription": "Como o bebedouro tipo fonte ajuda cães e gatos a beberem mais água fresca, cuidados de limpeza e pontos de atenção antes da compra.",
+    "title": "Fonte de Água em Inox Silenciosa: incentiva o pet a beber mais água limpa",
+    "subtitle": "Água em fluxo contínuo, filtrada e fresca o dia inteiro para cães pequenos e gatos que ignoram água parada.",
+    "metaDescription": "Como a fonte de água silenciosa em inox ajuda gatos e cães a beberem mais água, cuidados semanais de limpeza e troca de filtro.",
     "pet": "ambos",
     "category": "Hidratação",
-    "image": "",
-    "imageAlt": "Bebedouro automático tipo fonte com água corrente limpa para cães e gatos",
+    "image": "assets/images/bebedouro-automatico.jpg",
+    "imageAlt": "Gato bebendo água corrente de uma fonte automática em aço inox sobre bancada iluminada",
     "benefits": [
-      "Água em movimento atrai naturalmente gatos e cães que bebem pouca água parada.",
-      "Filtro de carvão ativado retém pelos, poeira e ajuda a evitar gosto ruim.",
-      "Reservatório com boa autonomia traz tranquilidade nos dias de trabalho fora.",
-      "Bombas modernas têm funcionamento silencioso para não assustar pets sensíveis."
+      "Água em movimento desperta o interesse natural de gatos e cães, ajudando na saúde renal.",
+      "Corpo em aço inox é mais higiênico, não risca fácil e evita acúmulo de gordura do plástico.",
+      "Bomba silenciosa com visor de nível facilita acompanhar quando completar a água.",
+      "Sistema de filtragem retém pelos, poeira e mantém a água sem cheiro ao longo do dia."
     ],
-    "honestTip": "Bebedouro automático não elimina a limpeza: lave o reservatório e a bomba pelo menos uma vez por semana para não formar limo e confira o custo e disponibilidade dos refis de filtro.",
-    "howToUse": "Nos primeiros dias, mantenha o pote antigo ao lado da fonte ligada para o pet se acostumar com o som suave da água. Posicione longe da caixa de areia e com o fio bem preso atrás do móvel.",
+    "honestTip": "Mesmo com filtro, nenhuma fonte dispensa limpeza: lave a cuba, o rotor da bomba e o pré-filtro ao menos uma vez por semana para evitar limo, e confira a reposição dos filtros compatíveis.",
+    "howToUse": "Nos primeiros dias, deixe o pote tradicional ao lado da fonte ligada para pets mais desconfiados se acostumarem com o barulhinho suave. Posicione longe da caixa de areia.",
     "faqs": [
       {
         "question": "Gasta muita energia elétrica?",
-        "answer": "Não. A maioria das fontes usa bombas USB de baixíssima potência, com consumo mensal bem reduzido mesmo ligada 24h."
+        "answer": "Não. Bombas de fonte pet operam em baixa tensão (USB) e têm consumo mensal mínimo mesmo ligadas 24 horas."
       },
       {
         "question": "Com que frequência trocar o filtro?",
-        "answer": "Em média a cada 2 a 4 semanas, dependendo de quantos pets usam a fonte e da quantidade de pelos no ambiente."
+        "answer": "Em média a cada 2 a 4 semanas, dependendo da quantidade de pets usando e dos pelos no ambiente."
       }
     ],
-    "amazonUrl": "",
+    "amazonUrl": "https://www.amazon.com.br/Bebedouro-Comedouros-Bebedouros-Acessorios-Silenciosa/dp/B0DGTKZ2S1?pf_rd_r=A4PPHGP815B6PGA1DVRQ&pf_rd_p=a43a02c5-fe2d-4a34-af71-7d62fff70488&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&linkCode=ll2&tag=patalegre-20&linkId=2b21430cbc14d3be58e2878766ed2b7b&ref_=as_li_ss_tl",
     "relatedSlugs": [
-      "comedouro-elevado",
-      "coleira-com-tag"
+      "comedouro-elevado-porcelana-gato",
+      "comedouro-elevado"
     ],
     "published": true
   },
   {
     "slug": "coleira-com-tag",
-    "title": "Coleira com Tag de Identificação: tranquilidade extra nos passeios e em casa",
-    "subtitle": "Uma camada simples de proteção para que quem encontrar seu pet consiga falar com você na hora.",
-    "metaDescription": "Guia direto sobre coleira com tag de identificação para cães e gatos: o que gravar, cuidados de conforto e segurança no dia a dia.",
+    "title": "Pingente com QR Code para Coleira: contato rápido se o pet escapar",
+    "subtitle": "Quem encontrar seu cão ou gato aponta a câmera do celular para a tag e acessa os dados de contato na hora, sem depender de bateria.",
+    "metaDescription": "Vale a pena usar tag com QR Code na coleira do pet? Veja vantagens, cuidados de ajuste e como manter a identificação sempre funcional.",
     "pet": "ambos",
     "category": "Passeio & Segurança",
-    "image": "",
-    "imageAlt": "Coleira confortável com tag de identificação segura para cães e gatos",
+    "image": "assets/images/coleira-com-tag.jpg",
+    "imageAlt": "Cão dourado usando coleira marrom com pingente metálico de identificação por QR Code",
     "benefits": [
-      "Identificação visível acelera o reencontro em portões abertos, viagens ou sustos na rua.",
-      "Modelos leves e bem ajustados não incomodam o pescoço nem puxam o pelo.",
-      "Opção de placa silenciosa ou encaixe firme evita barulho constante ao caminhar.",
-      "Excelente custo-benefício como item básico de segurança mesmo para pets com microchip."
+      "Permite atualizar telefone, nome e observações (como medicações) sem precisar gravar outra plaquinha.",
+      "Não depende de pilha nem de assinatura mensal para funcionar quando alguém escanear.",
+      "Leve e discreta na coleira diária, sem atrapalhar o conforto no pescoço.",
+      "Funciona como reforço imediato mesmo para pets que já possuem microchip."
     ],
-    "honestTip": "Para gatos que circulam pela casa ou quintal, dê preferência a fechos com trava de segurança anti-enforcamento (breakaway). Para cães puxadores, use a coleira com tag só para identificação e prenda a guia no peitoral.",
-    "howToUse": "Ao ajustar, deixe espaço para passar dois dedos confortavelmente entre a coleira e o pescoço do pet. Na plaquinha ou QR Code, priorize o nome do pet e dois telefones com WhatsApp (evite colocar endereço completo).",
+    "honestTip": "A tag com QR Code não substitui um rastreador GPS em tempo real: ela depende de alguém encontrar o pet e ler o código. Em gatos que sobem em muros, use apenas em coleira com trava anti-enforcamento (breakaway).",
+    "howToUse": "Antes de colocar no pet, cadastre seu WhatsApp principal e um telefone reserva, teste a leitura com a câmera do celular e deixe folga de dois dedos na coleira.",
     "faqs": [
       {
-        "question": "Qual informação é mais importante colocar na tag?",
-        "answer": "Nome do pet e pelo menos um telefone com DDD e WhatsApp atualizado; se couber, uma observação curta como 'uso medicação'."
+        "question": "Quem encontrar precisa baixar algum aplicativo?",
+        "answer": "Não. Qualquer câmera moderna de celular lê o QR Code direto e abre a ficha com seus contatos no navegador."
       },
       {
-        "question": "Se meu pet já tem microchip, ainda precisa de tag?",
-        "answer": "Sim. O microchip exige leitor específico em clínica ou abrigo, enquanto a tag permite que qualquer vizinho ligue para você na hora."
+        "question": "Posso prender a guia na mesma argola da tag?",
+        "answer": "Evite. Prenda a guia na argola própria da coleira ou peitoral para não forçar nem soltar a argolinha da tag."
       }
     ],
-    "amazonUrl": "",
+    "amazonUrl": "https://www.amazon.com.br/Pinn-Pet-Pingente-inteligente-qrcode/dp/B0B64KTL4K?content-id=amzn1.sym.ad70a180-419e-40e7-9bae-dd34c8922b7b&dib=eyJ2IjoiMSJ9.v05QC8dv-Egr5j7s4_FXh6VFOznMm8k84WVLH0cbstPmcHbiDZg1XDgQ-myge7r4VKR-ullCMc5cxcC575MfE9V0vKYsPtnevAi2pefX9TFDl3meFqsnbH8Z8CpPhUgqyRV7J2HJTimOAeLzq3p7CabRJ5MxL8G9KlDt_jztclBDw3zqqdZ6wg40xWfHTQY8DOd76LdqzaAey_WqO0qW8zRgsFYL5Ax8Z6hrOQ87Tm02wdTvBN6Flg-9cnulkPRIdPtaO3KUV-Uw9sHlpHSrZICB96-rcN6PAotXu1hZEJ8.aNfKhd50EDfUdvy2WIGf2Gfv69o6Rcf5VO63kHDBA2o&dib_tag=se&pd_rd_r=596375fb-b79b-4228-af31-3b39ac82ac66&pd_rd_w=JaCbm&pd_rd_wg=DZSoO&qid=1785517015&refinements=p_72%3A17833786011&s=pet-products&sr=1-6&ufe=app_do%3Aamzn1.fos.6d798eae-cadf-45de-946a-f477d47705b9&linkCode=ll2&tag=patalegre-20&linkId=6222636c56238a2dd07d56b5c92559e&ref_=as_li_ss_tl",
+    "relatedSlugs": [
+      "guia-maos-livres-cachorro",
+      "limpa-patas-pos-passeio"
+    ],
+    "published": true
+  },
+  {
+    "slug": "escova-autolimpante-pet",
+    "title": "Escova Autolimpante: remove pelos soltos sem machucar e limpa em 1 clique",
+    "subtitle": "Recolhe os pinos com um botão para soltar toda a manta de pelo de uma vez, evitando bagunça pela casa.",
+    "metaDescription": "Por que a escova autolimpante reduz pelos no sofá e bolas de pelo em gatos, para quais pelagens funciona melhor e como usar sem machucar.",
+    "pet": "ambos",
+    "category": "Higiene",
+    "image": "assets/images/escova-autolimpante-pet.jpg",
+    "imageAlt": "Gato cinza peludo aproveitando a escovação com escova autolimpante de botão retrátil",
+    "benefits": [
+      "Botão retrátil empurra os pelos acumulados para fora das cerdas em segundos.",
+      "Pontas protegidas massageiam a pele sem arranhar quando usadas com leveza.",
+      "Ajuda a prevenir nós na pelagem e reduz bolas de pelo em gatos.",
+      "Diminui visivelmente a quantidade de pelos soltos em sofás, camas e roupas."
+    ],
+    "honestTip": "Não use para tentar arrancar nós já empedrados à força: rasqueadeiras autolimpantes servem para manutenção e subpelo; em nós muito fechados, desfaça aos poucos com os dedos ou consulte um tosador.",
+    "howToUse": "Escove sempre no sentido do crescimento do pelo com passadas curtas e suaves, sem pressionar contra a pele. No fim, aperte o botão e jogue o chumaço direto no lixo.",
+    "faqs": [
+      {
+        "question": "Funciona em cães e gatos de pelo curto?",
+        "answer": "Sim, especialmente na troca de estação, desde que você faça movimentos bem leves sem esfregar o mesmo ponto repetidas vezes."
+      },
+      {
+        "question": "Quantas vezes por semana escovar?",
+        "answer": "Em pelagem longa, 3 a 4 sessões rápidas por semana já evitam nós; em pelo curto, 1 a 2 vezes costuma bastar."
+      }
+    ],
+    "amazonUrl": "https://www.amazon.com.br/itPlus-autom%C3%A1tica-escova%C3%A7%C3%A3o-suavemente-emaranhados/dp/B08GWZ26PL?content-id=amzn1.sym.ad70a180-419e-40e7-9bae-dd34c8922b7b&dib=eyJ2IjoiMSJ9.8cECDb2k-PqfUZiBUoAJ_7E1LClcmAPcFQaBSpXspMsJ2TE5523-F2SRNOuJIR0I4mhl9iL5d35ztv4UWH0P73e-EOb0RMB8oLdPkJZkEFWA177N4BwbKLy6fXx6Qoc6eTF94pCvxuEcNdMRCGUTBQ.g22CKrvf65ZTTyKIvHfbNxWNDomC7Qg_kHL2socnyJw&dib_tag=se&pd_rd_r=513da763-a210-40db-8193-c51455d55540&pd_rd_w=ggaY9&pd_rd_wg=inOVF&qid=1785336192&refinements=p_72%3A17833786011&s=pet-products&sr=1-219&xpid=grlxVphlvrggq&th=1&linkCode=ll2&tag=patalegre-20&linkId=a56a2b1aba4ab260b7f7318911aedd9e&ref_=as_li_ss_tl",
+    "relatedSlugs": [
+      "limpa-patas-pos-passeio",
+      "cama-gato-janela1"
+    ],
+    "published": true
+  },
+  {
+    "slug": "limpa-patas-pos-passeio",
+    "title": "Limpa-Patas Pós-Passeio: fim das pegadas de barro pela casa após caminhar",
+    "subtitle": "Cerdas macias de silicone limpam entre as almofadinhas da pata direto na porta de entrada, sem precisar levar o cão para o box.",
+    "metaDescription": "Como funciona o limpa-patas massageador após o passeio, quando substitui o banho nas patas e cuidados de secagem para evitar umidade.",
+    "pet": "caes",
+    "category": "Higiene",
+    "image": "assets/images/limpa-patas-pos-passeio.jpg",
+    "imageAlt": "Cão sentado no tapete da entrada levantando a pata ao lado de um frasco limpa-patas e paninho seco",
+    "benefits": [
+      "Remove poeira da calçada, terra e grama acumulada entre os coxins em poucos segundos.",
+      "Cerdas de silicone flexíveis não machucam e viram uma leve massagem na pata.",
+      "Evita dar banhos frequentes demais ou ressecar a pele com lenços perfumados.",
+      "Prático para deixar no hall de entrada junto de um paninho seco."
+    ],
+    "honestTip": "Limpar não dispensa secar: depois de usar, passe sempre um pano seco entre os dedos do cão para não deixar umidade presa, o que pode favorecer fungos e lambedura.",
+    "howToUse": "Faça da rotina um momento positivo: deixe o limpa-patas perto da porta, limpe uma pata por vez sem apertar e recompense o cão com um petisco pequeno nos primeiros dias.",
+    "faqs": [
+      {
+        "question": "Serve para cães que estranham mexer nas patas?",
+        "answer": "Sim, se você começar tocando devagar por 2–3 segundos e associar a um agrado antes de fazer todas as patas de uma vez."
+      }
+    ],
+    "amazonUrl": "https://www.amazon.com.br/Limpa-Patas-Massageador-Pet-Life/dp/B0CGVTWB73?content-id=amzn1.sym.ad70a180-419e-40e7-9bae-dd34c8922b7b&dib=eyJ2IjoiMSJ9.H2f9ooqh8jYRry-Kn0oe7aclR-X7NnzFTS75wZ7j_ZlPENzc_m1r2_sM2huQeS6WbcfMN4d3hnWlf4AkqYwyoi9SyLPcZc6qgOqv83bD1D27labxK6De0FankX5x69lFD5mfhOY6MXQvPGymy58AjUA0N7HWYWAW5XQxAuVjadEaN7xWHNz6vg3-soFhI7S0ZiXHF_9kJCjMau1CNz7EwA.P8H9y1VZryktHhpy1v_DLAmqxe3yW3KU48LAPb4RSVE&dib_tag=se&pd_rd_r=513da763-a210-40db-8193-c51455d55540&pd_rd_w=ggaY9&pd_rd_wg=inOVF&qid=1785337598&refinements=p_72%3A17833786011&s=pet-products&sr=1-372&xpid=grlxVphlvrggq&linkCode=ll2&tag=patalegre-20&linkId=1364bce7a7e4b12f6f52e65a150d6db1&ref_=as_li_ss_tl",
+    "relatedSlugs": [
+      "guia-maos-livres-cachorro",
+      "escova-autolimpante-pet"
+    ],
+    "published": true
+  },
+  {
+    "slug": "rampa-cama-pet",
+    "title": "Rampa Ajustável para Cama e Sofá: protege coluna e articulações sem pulos",
+    "subtitle": "Reduz o impacto diário nas patas e vértebras de filhotes, cães idosos ou raças de coluna alongada.",
+    "metaDescription": "Vale a pena trocar pulos pela rampa ajustável para cães? Veja benefícios para coluna e joelhos, medidas para conferir e treino de adaptação.",
+    "pet": "caes",
+    "category": "Bem-Estar & Conforto",
+    "image": "assets/images/rampa-cama-pet.jpg",
+    "imageAlt": "Cão pequeno descendo com segurança por uma rampa antiderrapante encostada na cama",
+    "benefits": [
+      "Elimina o impacto repetitivo de pular do sofá ou da cama várias vezes ao dia.",
+      "Superfície antiderrapante dá firmeza até para cães idosos ou com pisos lisos em volta.",
+      "Regulagem de altura adapta a inclinação tanto para sofás baixos quanto para camas box.",
+      "Dobra plana para guardar embaixo da cama quando precisar de espaço."
+    ],
+    "honestTip": "Cães não usam a rampa automaticamente no primeiro minuto: se o ângulo ficar muito íngreme para a altura da sua cama, o pet pode continuar pulando pela lateral. Confira o comprimento antes de comprar.",
+    "howToUse": "Encoste a rampa firme na lateral da cama e guie o cão devagar usando petiscos ao longo do piso antiderrapante nas primeiras subidas e descidas.",
+    "faqs": [
+      {
+        "question": "Qual o peso máximo ou porte indicado?",
+        "answer": "Confira sempre na descrição do anúncio o limite de peso suportado e a largura da pista para garantir estabilidade para o porte do seu cão."
+      },
+      {
+        "question": "Rampa é melhor que escadinha?",
+        "answer": "Para cães de coluna longa (como Dachshund) ou com dor articular, a rampa contínua costuma ser mais suave do que degraus."
+      }
+    ],
+    "amazonUrl": "https://www.amazon.com.br/Rampa-Para-Cachorro-Regulagem-Altura/dp/B0FC4DVXRB?content-id=amzn1.sym.ad70a180-419e-40e7-9bae-dd34c8922b7b&dib=eyJ2IjoiMSJ9.bIycBjie5Rve3JQfbk4NM9VQGHPJR7EhllVnKMG0FajHD2rcqltCcPCAwMMbzydd5HbZyRPW6gLfA48gFZYxz9fKe3rENfazdg3VeFCR0NWJPUwq6Y6VgRDu4rHkPa-tviDoN9LKztv8NkNzAfFMsTfWWIbgPu-puoIwDq9O37HAUahsYrXcFiN620IdHIMT-3dzRg_BLu7hl5r_prtgUk21MAEqN4w7QAN4_BNOvEDbzSy6ghpxVSFTeoInysEBEZSPJoODOLEgwjB1MrUGAXznosy8pmXUCGJfxa3kMe4.DGGrtYJigr97rc9OL8-EcNGF4fb5KstF3PfvXbRVblw&dib_tag=se&pd_rd_r=513da763-a210-40db-8193-c51455d55540&pd_rd_w=ggaY9&pd_rd_wg=inOVF&qid=1785345515&refinements=p_72%3A17833786011&s=pet-products&sr=1-435&ufe=app_do%3Aamzn1.fos.a492fd4a-f54d-4e8d-8c31-35e0a04ce61e&xpid=grlxVphlvrggq&linkCode=ll2&tag=patalegre-20&linkId=946c81d52cf7e5ff62b4dd160ff9f0cb&ref_=as_li_ss_tl",
+    "relatedSlugs": [
+      "comedouro-elevado",
+      "cama-gato-janela1"
+    ],
+    "published": true
+  },
+  {
+    "slug": "guia-maos-livres-cachorro",
+    "title": "Guia Mãos Livres Ajustável: mais conforto e controle nas caminhadas",
+    "subtitle": "Prende na cintura ou transversal no corpo para caminhar, correr ou segurar o celular e sacolinha sem perder a segurança.",
+    "metaDescription": "Como usar a guia mãos livres multifuncional com segurança, quando evitar e ajustes ideais para passeios mais tranquilos.",
+    "pet": "caes",
+    "category": "Passeio & Segurança",
+    "image": "assets/images/guia-maos-livres-cachorro.jpg",
+    "imageAlt": "Tutor caminhando no parque com cão na guia mãos livres presa transversalmente com mosquetões",
+    "benefits": [
+      "Libera as mãos durante caminhadas longas, corridas leves ou quando leva compras.",
+      "Mosquetões e alça adicional permitem segurar curto rapidamente em cruzamentos.",
+      "Regulagem multifuncional serve tanto na cintura quanto atravessada no ombro.",
+      "Distribui melhor puxões leves pelo tronco em vez de sobrecarregar o pulso."
+    ],
+    "honestTip": "Se o seu cão ainda puxa muito forte ou reage bruscamente a outros cães e motos, uma guia presa ao corpo pode desequilibrar você: treine primeiro na guia tradicional ou use a alça de mão próxima em áreas movimentadas.",
+    "howToUse": "Ajuste o comprimento deixando o cão caminhar ao seu lado sem folga exagerada para tropeços, e prenda sempre em um peitoral bem ajustado.",
+    "faqs": [
+      {
+        "question": "Dá para usar como guia comum na mão?",
+        "answer": "Sim. Os mosquetões permitem converter facilmente do modo transversal/cintura para guia tradicional quando precisar."
+      }
+    ],
+    "amazonUrl": "https://www.amazon.com.br/Cachorros-Multifuncional-Ajust%C3%A1vel-Caminhada-Mosquet%C3%B5es/dp/B0DPPBX1W3?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1XQ1WN7YTTVO&dib=eyJ2IjoiMSJ9.VeQlIPVVHDd6fbjw52PAswqYsE_8ZXl_1LKq-AkjwFQ8UNqTcwAuc9MSib7ZyuqtpLOMSCxvFexWVa1ZYr9TRQta_aDmfSm3qttS1QHSA42qDyPLd-WndCE61gFqvxSDTsf1UipE-DytLJdchGgphEdbG2nN_Sy9G8WucVHqyhHjqfNjbN4cBue6fpi_51Gmyz17V-Q0CDxWEsxleMI4y5W6WbO10s_ZuHKKfF0NcsXGdfrjg3-juZgzXIYW68wxKvpA_8dJBmd7EIrTZssncc2dL7FUWdiOWwsASbH8zkY.ACyIH-dMMbTB5SOZSJrE49XfitPLpF3i8bW8iqKMP6g&dib_tag=se&keywords=Crossbody%2Fhands-free%2Bdog%2Bleash&qid=1785350409&s=pet-products&sprefix=crossbody%2Fhands-free%2Bdog%2Bleash%2Cpets%2C192&sr=1-4&ufe=app_do%3Aamzn1.fos.db68964d-7c0e-4bb2-a95c-e5cb9e32eb12&th=1&linkCode=ll2&tag=patalegre-20&linkId=83ca312ac23b8ce45541abaa5c68dcaf&ref_=as_li_ss_tl",
+    "relatedSlugs": [
+      "coleira-com-tag",
+      "limpa-patas-pos-passeio"
+    ],
+    "published": true
+  },
+  {
+    "slug": "comedouro-elevado-porcelana-gato",
+    "title": "Comedouro Elevado de Porcelana para Gatos: postura melhor e sem acne felina",
+    "subtitle": "Tigela rasa em porcelana branca na altura do focinho: não acumula bactérias do plástico e evita desconforto nos bigodes.",
+    "metaDescription": "Por que o comedouro elevado de porcelana faz diferença para gatos: ajuda contra acne felina, vômito pós-refeição e fadiga dos bigodes.",
+    "pet": "gatos",
+    "category": "Alimentação",
+    "image": "assets/images/comedouro-elevado-porcelana-gato.jpg",
+    "imageAlt": "Gato cinza claro comendo ração em um comedouro elevado branco de porcelana",
+    "benefits": [
+      "Porcelana não risca nem retém resíduos oleosos da ração, ajudando a evitar acne felina no queixo.",
+      "Elevação suave facilita a deglutição e reduz episódios de regurgitação logo após comer.",
+      "Prato largo e raso evita que as bordas fiquem apertando os bigodes sensíveis do gato.",
+      "Material firme e pesadinho não escorrega fácil pelo piso."
+    ],
+    "honestTip": "Por ser porcelana, exige cuidado ao lavar para não trincar ou cair na pia — vale ter um tapetinho antiderrapante embaixo se o gato costuma brincar perto da área de comida.",
+    "howToUse": "Lave o prato com água morna e detergente neutro neutro diariamente (ou pelo menos após ração úmida) e mantenha longe do pote de água e da caixa de areia.",
+    "faqs": [
+      {
+        "question": "Por que o plástico costuma dar pontinhos pretos no queixo do gato?",
+        "answer": "Micro-riscos no plástico acumulam gordura e bactérias que irritam a pele do queixo (acne felina), algo bem mais raro em porcelana ou inox."
+      }
+    ],
+    "amazonUrl": "https://www.amazon.com.br/Comedouro-Elevado-Prato-Porcelana-Branca/dp/B0H3XTCPCY?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=32VNBGQ6QXBMV&dib=eyJ2IjoiMSJ9.cH6T-YiId_h8bVE0sjJBm0f6XK1a2_TXJIrpMxApp2a34oZZpC_Ezb9aTOK05IM5EBmZpxegzJInLii2Mi7DiRRx6_x_caS91lKJl1QeF4U5pb1BdrRl76BCvdNx3UImEyxNmnVppR7gi6qgsdXk3fgTBiPIy3qBl5yblzKNGVVsudnYuYJNCRk8oR2vyoMnzNCghIwJi25jFbmxXHDPR9NwqFRtkiQC8bPTAxiuuhw72kIQy0Zmg9Co_H5KoSQwerQMz9tyQg1aWKW_Txi8IdMqWXuSYy4Pz-j_OORyn1k.snzaMcM-6omQoKV5TjHFLU7-quryiqpPsUJhnNRPDJw&dib_tag=se&keywords=Ceramic%2Bcat%2Bfeeding%2Bbowls&qid=1785350125&s=pet-products&sprefix=ceramic%2Bcat%2Bfeeding%2Bbowls%2Cpets%2C184&sr=1-10&ufe=app_do%3Aamzn1.fos.6d798eae-cadf-45de-946a-f477d47705b9&th=1&linkCode=ll2&tag=patalegre-20&linkId=eaa0909014c472e8f967152a8baba3bc&ref_=as_li_ss_tl",
     "relatedSlugs": [
       "bebedouro-automatico",
-      "comedouro-lento"
+      "cama-gato-janela1"
+    ],
+    "published": true
+  },
+  {
+    "slug": "cama-gato-janela1",
+    "title": "Cama Suspensa de Janela para Gatos: sol, vista e descanso sem ocupar chão",
+    "subtitle": "Fixa direto no vidro com ventosas fortes para o gato cochilar no sol e observar o movimento com segurança.",
+    "metaDescription": "Como instalar a cama suspensa de janela com ventosas para gatos com segurança, truque para não soltar do vidro e para quais gatos funciona.",
+    "pet": "gatos",
+    "category": "Bem-Estar & Conforto",
+    "image": "assets/images/cama-gato-janela1.jpg",
+    "imageAlt": "Gato laranja cochilando ao sol em uma cama suspensa macia presa ao vidro da janela por ventosas",
+    "benefits": [
+      "Satisfaz a necessidade natural do gato de ficar no alto observando pássaros e movimento.",
+      "Libera espaço útil no chão em apartamentos e quartos menores.",
+      "Instalação limpa com ventosas no vidro, sem precisar furar parede.",
+      "Acolchoado macio convida para longas sonecas no sol da manhã."
+    ],
+    "honestTip": "Ventosa só fixa com segurança em vidro bem liso e limpo — e a janela precisa ter tela de proteção instalada antes de colocar o gato lá em cima. Em gatos muito pesados ou dois gatos juntos, confira o limite de peso do modelo.",
+    "howToUse": "Limpe o vidro com álcool, mergulhe as ventosas em água morna por 2 minutos antes de pressionar e teste puxando com a mão antes de apresentar ao gato.",
+    "faqs": [
+      {
+        "question": "As ventosas costumam soltar com o tempo?",
+        "answer": "Com variação forte de temperatura podem perder vácuo aos poucos; por isso vale pressionar e conferir a firmeza a cada 2 ou 3 semanas."
+      }
+    ],
+    "amazonUrl": "https://www.amazon.com.br/Suspensa-Janela-Ventosa-Caminha-Conforto/dp/B0FBGT2NZN?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=37FP8GS27PUE7&dib=eyJ2IjoiMSJ9.FRgnDFEV68fCUaSQ5viyb6-gA-9pDNM21aJo-b2JPK2mYpH-jOQ52HA-60GfaG7zMzWgzuJsGx-NX2RCkimfB_yARYle_0RH3yJyTNMb3ru1Lpk3IuAmLy3A98x_Y1iI3DfhEZJnu5RiBWFJTHd5_M710CHNZpqvycZhaCq3yExTvqppwO0zcE5-fjsKo489FGLutZEavvgVNy3q12UBB9q3gTVBSaLzvPZujzs7swTw95n3zlM1yIssXTr3fg318aT2NFtLixkmh1uT4Vqd_JHfOhNwRtir_RbyHOU95Sg.hOWgs7MSdiUM9LDAnK1f3t-48H70_A2rEfbLIpQfa04&dib_tag=se&keywords=cama%2Bsuspensa%2Bgato&qid=1786717897&sprefix=cama%2Bsuspensa%2Bg%2Caps%2C561&sr=8-14&ufe=app_do%3Aamzn1.fos.6121c6c4-c969-43ae-92f7-cc248fc6181d&th=1&linkCode=ll2&tag=patalegre-20&linkId=dfc002beb58eb161e38fd18835995d76&ref_=as_li_ss_tl",
+    "relatedSlugs": [
+      "comedouro-elevado-porcelana-gato",
+      "escova-autolimpante-pet"
     ],
     "published": true
   }
