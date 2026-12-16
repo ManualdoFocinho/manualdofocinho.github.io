@@ -13,6 +13,7 @@ test("site.json matches expected configuration", () => {
   assert.equal(site.baseUrl, "https://manualdofocinho.github.io");
   assert.equal(site.pinterestUrl, "https://br.pinterest.com/ManualDoFocinho/");
   assert.equal(site.contactEmail, "manualdofocinho@proton.me");
+  assert.equal(site.favicon, "assets/images/perfil-manual-do-focinho.jpg");
   assert.equal(site.defaultOgImage, "");
   assert.deepEqual(site.analytics, { gaMeasurementId: "", pinterestTagId: "" });
   assert.ok(site.tagline && site.tagline.length > 10);

@@ -112,6 +112,7 @@ export function validateSiteConfig(site, rootDir) {
     site.affiliateDisclosure,
     "affiliateDisclosure"
   );
+  const favicon = assertLocalAssetExists(site.favicon ?? "", "favicon", rootDir);
   const defaultOgImage = assertLocalAssetExists(
     site.defaultOgImage ?? "",
     "defaultOgImage",
@@ -130,6 +131,7 @@ export function validateSiteConfig(site, rootDir) {
     pinterestUrl,
     contactEmail,
     affiliateDisclosure,
+    favicon,
     defaultOgImage,
     analytics: {
       gaMeasurementId: String(analyticsRaw.gaMeasurementId ?? "").trim(),

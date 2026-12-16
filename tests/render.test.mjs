@@ -166,3 +166,18 @@ test("renderSitemapXml excludes products with empty amazonUrl and renderRobotsTx
   const robots = renderRobotsTxt(baseSite);
   assert.ok(robots.includes("Sitemap: https://manualdofocinho.github.io/sitemap.xml"));
 });
+
+test("renderDocumentShell emits favicon link only when site.favicon is configured", () => {
+  const withoutIcon = renderHomePage(baseSite, [makeProduct()]);
+  assert.equal(withoutIcon.includes(`rel="icon"`), false);
+
+  const withIcon = renderHomePage(
+    { ...baseSite, favicon: "assets/images/perfil-manual-do-focinho.jpg" },
+    [makeProduct()]
+  );
+  assert.ok(
+    withIcon.includes(
+      `<link rel="icon" href="/assets/images/perfil-manual-do-focinho.jpg" type="image/jpeg">`
+    )
+  );
+});

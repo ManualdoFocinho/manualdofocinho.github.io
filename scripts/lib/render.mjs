@@ -96,6 +96,26 @@ function renderFooter(site) {
   </footer>`;
 }
 
+const FAVICON_MIME_TYPES = {
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".png": "image/png",
+  ".webp": "image/webp",
+  ".svg": "image/svg+xml",
+  ".ico": "image/x-icon",
+};
+
+function renderFaviconTag(faviconPath) {
+  const cleanPath = String(faviconPath ?? "").trim().replace(/^\/+/, "");
+  if (!cleanPath) {
+    return "";
+  }
+  const extMatch = cleanPath.toLowerCase().match(/\.[a-z0-9]+$/);
+  const mime = extMatch ? FAVICON_MIME_TYPES[extMatch[0]] : "";
+  const typeAttr = mime ? ` type="${mime}"` : "";
+  return `\n  <link rel="icon" href="/${escapeHtml(cleanPath)}"${typeAttr}>`;
+}
+
 function renderDocumentShell({
   site,
   pageTitle,
@@ -109,6 +129,7 @@ function renderDocumentShell({
 }) {
   const canonicalUrl = `${site.baseUrl}${canonicalPath}`;
   const robotsTag = noindex ? `\n  <meta name="robots" content="noindex">` : "";
+  const faviconTag = renderFaviconTag(site.favicon);
   const analyticsHead = renderAnalyticsHead(site.analytics);
   const socialMeta = renderSocialMeta({
     title: pageTitle,
@@ -129,7 +150,7 @@ function renderDocumentShell({
   <title>${escapeHtml(pageTitle)}</title>
   <meta name="description" content="${escapeHtml(description)}">${robotsTag}
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
-  ${socialMeta}
+  ${socialMeta}${faviconTag}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">

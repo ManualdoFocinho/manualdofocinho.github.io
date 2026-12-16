@@ -55,6 +55,10 @@ test("validateSiteConfig accepts real site.json and rejects invalid configs", ()
     () => validateSiteConfig({ ...realSite, defaultOgImage: "assets/images/missing.png" }, ROOT),
     /defaultOgImage/i
   );
+  assert.throws(
+    () => validateSiteConfig({ ...realSite, favicon: "assets/images/missing-icon.jpg" }, ROOT),
+    /favicon/i
+  );
 });
 
 test("validateProducts accepts real products.json and defaults omitted published to true", () => {
