@@ -9,6 +9,7 @@ import {
 import {
   renderHomePage,
   renderNotFoundPage,
+  renderPrivacidadePage,
   renderProductPage,
   renderRobotsTxt,
   renderSitemapXml,
@@ -73,6 +74,10 @@ export function buildSite({ rootDir }) {
 
   writeTextFile(path.join(resolvedRoot, "index.html"), renderHomePage(site, activeProducts));
   writeTextFile(path.join(resolvedRoot, "sobre", "index.html"), renderSobrePage(site));
+  writeTextFile(
+    path.join(resolvedRoot, "privacidade", "index.html"),
+    renderPrivacidadePage(site)
+  );
   writeTextFile(path.join(resolvedRoot, "404.html"), renderNotFoundPage(site));
   writeTextFile(
     path.join(resolvedRoot, "sitemap.xml"),

@@ -59,6 +59,7 @@ test("buildSite generates static pages, excludes unpublished entries, and exclud
 
     assert.equal(fs.existsSync(path.join(dir, "index.html")), true);
     assert.equal(fs.existsSync(path.join(dir, "sobre", "index.html")), true);
+    assert.equal(fs.existsSync(path.join(dir, "privacidade", "index.html")), true);
     assert.equal(fs.existsSync(path.join(dir, "404.html")), true);
     assert.equal(fs.existsSync(path.join(dir, "robots.txt")), true);
     assert.equal(fs.existsSync(path.join(dir, "products", "item-ativo", "index.html")), true);

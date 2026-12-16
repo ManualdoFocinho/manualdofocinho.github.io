@@ -88,6 +88,7 @@ function renderFooter(site) {
       <nav class="footer-links" aria-label="Rodapé">
         <a href="/">Catálogo</a>
         <a href="/sobre/">Sobre e Transparência</a>
+        <a href="/privacidade/">Política de Privacidade</a>
         <a href="${escapeHtml(site.pinterestUrl)}" target="_blank" rel="noopener noreferrer">Pinterest</a>
         <a href="mailto:${escapeHtml(site.contactEmail)}">${escapeHtml(site.contactEmail)}</a>
       </nav>
@@ -430,6 +431,74 @@ export function renderSobrePage(site) {
 }
 
 /**
+ * Renders the Privacy Policy page (`/privacidade/index.html`).
+ * @param {object} site
+ * @returns {string}
+ */
+export function renderPrivacidadePage(site) {
+  const hasGa = Boolean(site.analytics?.gaMeasurementId?.trim());
+  const hasPin = Boolean(site.analytics?.pinterestTagId?.trim());
+  const activeTrackers = [
+    hasGa ? "Google Analytics" : "",
+    hasPin ? "Pinterest Tag" : "",
+  ].filter(Boolean);
+
+  const cookiesCopy =
+    activeTrackers.length > 0
+      ? `Este site utiliza ${escapeHtml(activeTrackers.join(" e "))} para medição agregada de acessos e cliques em recomendações, o que pode envolver cookies técnicos dessas ferramentas.`
+      : `Atualmente, o ${escapeHtml(site.siteName)} não utiliza cookies próprios de rastreamento, anúncios ou análise de comportamento.`;
+
+  const mainHtml = `
+  <header class="site-header">
+    <div class="header-inner header-inner--narrow">
+      <a class="brand-link" href="/">${PAW_SVG}<span>${escapeHtml(site.siteName)}</span></a>
+      <a class="header-back" href="/">← Catálogo</a>
+    </div>
+  </header>
+  <main class="container container--narrow">
+    <article class="guide-card">
+      <span class="pill-tag">Política de Privacidade</span>
+      <h1 class="guide-title">Política de Privacidade — ${escapeHtml(site.siteName)}</h1>
+      <p class="guide-subtitle">Transparência sobre dados, cookies e links externos neste site.</p>
+
+      <section class="guide-section">
+        <h2>1. Coleta de dados e cookies</h2>
+        <p>O ${escapeHtml(site.siteName)} é um site informativo estático: não solicitamos cadastro, login, comentários ou envio de dados pessoais em formulários.</p>
+        <p>${cookiesCopy}</p>
+      </section>
+
+      <section class="guide-section">
+        <h2>2. Hospedagem e recursos técnicos</h2>
+        <p>Este site é hospedado pelo <strong>GitHub Pages</strong>, que pode registrar informações técnicas padrão de conexão (como endereço IP e navegador) em seus logs de infraestrutura para segurança e entrega das páginas. Também carregamos tipografia via <strong>Google Fonts</strong>.</p>
+      </section>
+
+      <section class="guide-section">
+        <h2>3. Links externos e programa de afiliados</h2>
+        <p>${escapeHtml(site.affiliateDisclosure)}</p>
+        <p>Ao clicar nos botões de produtos para visitar a <strong>Amazon Brasil</strong> ou nos links para o <strong>Pinterest</strong>, você sai do nosso domínio e passa a estar sujeito às políticas de privacidade e uso de cookies dessas plataformas.</p>
+      </section>
+
+      <section class="guide-section">
+        <h2>4. Contato e direitos (LGPD)</h2>
+        <p>Em caso de dúvidas sobre esta Política de Privacidade ou solicitações relacionadas à Lei Geral de Proteção de Dados (LGPD), entre em contato pelo e-mail <a href="mailto:${escapeHtml(site.contactEmail)}">${escapeHtml(site.contactEmail)}</a>.</p>
+      </section>
+
+      <p class="catalog-back"><a href="/">← Explorar os Mini-Guias</a></p>
+    </article>
+  </main>`;
+
+  return renderDocumentShell({
+    site,
+    pageTitle: `Política de Privacidade | ${site.siteName}`,
+    description: `Política de Privacidade, uso de cookies e links externos do ${site.siteName}.`,
+    canonicalPath: "/privacidade/",
+    imagePath: site.defaultOgImage,
+    bodyClass: "page-privacidade",
+    mainHtml,
+  });
+}
+
+/**
  * Renders the branded 404 page (`/404.html`).
  * @param {object} site
  * @returns {string}
@@ -474,6 +543,7 @@ export function renderSitemapXml(site, activeProducts) {
   const urls = [
     `${site.baseUrl}/`,
     `${site.baseUrl}/sobre/`,
+    `${site.baseUrl}/privacidade/`,
     ...activeProducts
       .filter((product) => Boolean(product.amazonUrl))
       .map((product) => `${site.baseUrl}${productPath(product.slug)}`),

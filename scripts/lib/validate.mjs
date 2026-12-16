@@ -3,6 +3,8 @@ import path from "node:path";
 
 export const RESERVED_SLUGS = new Set([
   "sobre",
+  "privacidade",
+  "products",
   "assets",
   "data",
   "scripts",

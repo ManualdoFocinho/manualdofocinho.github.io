@@ -6,6 +6,7 @@ import {
   renderHomePage,
   renderProductPage,
   renderSobrePage,
+  renderPrivacidadePage,
   renderNotFoundPage,
   renderSitemapXml,
   renderRobotsTxt,
@@ -137,6 +138,14 @@ test("renderSobrePage and renderNotFoundPage include required links and disclosu
   assert.ok(sobre.includes(baseSite.pinterestUrl));
   assert.ok(sobre.includes(`mailto:${baseSite.contactEmail}`));
   assert.ok(sobre.includes(baseSite.affiliateDisclosure));
+  assert.ok(sobre.includes(`href="/privacidade/"`));
+
+  const privacidade = renderPrivacidadePage(baseSite);
+  assert.ok(privacidade.includes("Política de Privacidade"));
+  assert.ok(privacidade.includes("GitHub Pages"));
+  assert.ok(privacidade.includes("Google Fonts"));
+  assert.ok(privacidade.includes(`mailto:${baseSite.contactEmail}`));
+  assert.ok(privacidade.includes(baseSite.affiliateDisclosure));
 
   const notFound = renderNotFoundPage(baseSite);
   assert.ok(notFound.includes(`href="/"`));
@@ -150,6 +159,7 @@ test("renderSitemapXml excludes products with empty amazonUrl and renderRobotsTx
   const xml = renderSitemapXml(baseSite, products);
   assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/</loc>"));
   assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/sobre/</loc>"));
+  assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/privacidade/</loc>"));
   assert.ok(xml.includes("<loc>https://manualdofocinho.github.io/products/comedouro-elevado/</loc>"));
   assert.equal(xml.includes("comedouro-lento"), false);
 

@@ -80,6 +80,10 @@ test("validateProducts rejects invalid slugs, pets, counts, URLs, relatedSlugs, 
     /reserved/i
   );
   assert.throws(
+    () => validateProducts([makeValidProduct({ slug: "privacidade" })], ROOT),
+    /reserved/i
+  );
+  assert.throws(
     () => validateProducts([makeValidProduct({ slug: "Comedouro Lento" })], ROOT),
     /slug/i
   );
