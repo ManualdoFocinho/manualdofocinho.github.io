@@ -22,12 +22,12 @@ test("site.json matches expected configuration", () => {
   assert.ok(site.affiliateDisclosure && site.affiliateDisclosure.includes("Amazon"));
 });
 
-test("products.json contains the 10 curated products with images and patalegre-20 links", () => {
+test("products.json contains the 20 curated products with images and patalegre-20 links", () => {
   const productsPath = path.join(ROOT, "data", "products.json");
   const products = JSON.parse(fs.readFileSync(productsPath, "utf8"));
 
   assert.equal(Array.isArray(products), true);
-  assert.equal(products.length, 10);
+  assert.equal(products.length, 20);
 
   const slugs = products.map((p) => p.slug);
   assert.deepEqual(slugs, [
@@ -41,6 +41,16 @@ test("products.json contains the 10 curated products with images and patalegre-2
     "guia-maos-livres-cachorro",
     "comedouro-elevado-porcelana-gato",
     "cama-gato-janela1",
+    "alimentador-automatico-pet",
+    "portao-cachorro-sem-furar",
+    "capa-banco-carro-pet",
+    "comedouro-bola-devagar",
+    "kit-anti-ansiedade-cao",
+    "cama-caverna-gato-feltro",
+    "toca-feltro-gato-aconchegante",
+    "placa-id-pet-aco-inox",
+    "sanitario-cachorro-pratico",
+    "caixa-areia-fechada-gaveta",
   ]);
 
   for (const product of products) {
@@ -49,7 +59,10 @@ test("products.json contains the 10 curated products with images and patalegre-2
     assert.ok(product.metaDescription.length > 20);
     assert.ok(["caes", "gatos", "ambos"].includes(product.pet));
     assert.ok(product.category.length > 2);
-    assert.ok(product.image.startsWith("assets/images/") && product.image.endsWith(".jpg"));
+    assert.ok(
+      product.image.startsWith("assets/images/") &&
+        (product.image.endsWith(".jpg") || product.image.endsWith(".png"))
+    );
     assert.equal(fs.existsSync(path.join(ROOT, product.image)), true);
     assert.ok(product.imageAlt.length > 5);
     assert.ok(product.benefits.length >= 3 && product.benefits.length <= 4);

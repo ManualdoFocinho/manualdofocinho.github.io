@@ -94,7 +94,7 @@ test("validateSiteConfig accepts real site.json and rejects invalid configs", ()
 test("validateProducts accepts real products.json and defaults omitted published to true", () => {
   const realProducts = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "products.json"), "utf8"));
   const validatedReal = validateProducts(realProducts, ROOT);
-  assert.equal(validatedReal.length, 10);
+  assert.equal(validatedReal.length, 20);
 
   const normalized = validateProducts(
     [makeValidProduct(), makeValidProduct({ slug: "segundo-item", published: false })],
