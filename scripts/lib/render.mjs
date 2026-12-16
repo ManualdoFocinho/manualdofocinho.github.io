@@ -129,6 +129,9 @@ function renderDocumentShell({
 }) {
   const canonicalUrl = `${site.baseUrl}${canonicalPath}`;
   const robotsTag = noindex ? `\n  <meta name="robots" content="noindex">` : "";
+  const domainVerifyTag = site.pinterestDomainVerify
+    ? `\n  <meta name="p:domain_verify" content="${escapeHtml(site.pinterestDomainVerify)}">`
+    : "";
   const faviconTag = renderFaviconTag(site.favicon);
   const analyticsHead = renderAnalyticsHead(site.analytics);
   const socialMeta = renderSocialMeta({
@@ -148,7 +151,7 @@ function renderDocumentShell({
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(pageTitle)}</title>
-  <meta name="description" content="${escapeHtml(description)}">${robotsTag}
+  <meta name="description" content="${escapeHtml(description)}">${robotsTag}${domainVerifyTag}
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
   ${socialMeta}${faviconTag}
   <link rel="preconnect" href="https://fonts.googleapis.com">

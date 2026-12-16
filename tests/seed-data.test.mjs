@@ -15,7 +15,9 @@ test("site.json matches expected configuration", () => {
   assert.equal(site.contactEmail, "manualdofocinho@proton.me");
   assert.equal(site.favicon, "assets/images/perfil-manual-do-focinho.jpg");
   assert.equal(site.defaultOgImage, "");
+  assert.equal(site.pinterestDomainVerify, "");
   assert.deepEqual(site.analytics, { gaMeasurementId: "", pinterestTagId: "" });
+  assert.equal(fs.existsSync(path.join(ROOT, ".nojekyll")), true);
   assert.ok(site.tagline && site.tagline.length > 10);
   assert.ok(site.affiliateDisclosure && site.affiliateDisclosure.includes("Amazon"));
 });

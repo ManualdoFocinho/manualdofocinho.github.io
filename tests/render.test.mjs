@@ -181,3 +181,18 @@ test("renderDocumentShell emits favicon link only when site.favicon is configure
     )
   );
 });
+
+test("renderDocumentShell emits p:domain_verify meta tag only when pinterestDomainVerify is set", () => {
+  const withoutVerify = renderHomePage(baseSite, [makeProduct()]);
+  assert.equal(withoutVerify.includes(`name="p:domain_verify"`), false);
+
+  const withVerify = renderHomePage(
+    { ...baseSite, pinterestDomainVerify: "0f07ad351f0f3cc0f9d7a6191cc23e75" },
+    [makeProduct()]
+  );
+  assert.ok(
+    withVerify.includes(
+      `<meta name="p:domain_verify" content="0f07ad351f0f3cc0f9d7a6191cc23e75">`
+    )
+  );
+});

@@ -59,6 +59,36 @@ test("validateSiteConfig accepts real site.json and rejects invalid configs", ()
     () => validateSiteConfig({ ...realSite, favicon: "assets/images/missing-icon.jpg" }, ROOT),
     /favicon/i
   );
+  assert.throws(
+    () => validateSiteConfig({ ...realSite, pinterestDomainVerify: "bad token!" }, ROOT),
+    /pinterestDomainVerify/i
+  );
+  assert.throws(
+    () =>
+      validateSiteConfig(
+        { ...realSite, analytics: { gaMeasurementId: "G-123';alert(1)", pinterestTagId: "" } },
+        ROOT
+      ),
+    /gaMeasurementId/i
+  );
+  assert.throws(
+    () =>
+      validateSiteConfig(
+        { ...realSite, analytics: { gaMeasurementId: "", pinterestTagId: "abc 123" } },
+        ROOT
+      ),
+    /pinterestTagId/i
+  );
+
+  const withValidIds = validateSiteConfig(
+    {
+      ...realSite,
+      pinterestDomainVerify: "0f07ad351f0f3cc0f9d7a6191cc23e75",
+      analytics: { gaMeasurementId: "G-TEST1234", pinterestTagId: "26123456789" },
+    },
+    ROOT
+  );
+  assert.equal(withValidIds.pinterestDomainVerify, "0f07ad351f0f3cc0f9d7a6191cc23e75");
 });
 
 test("validateProducts accepts real products.json and defaults omitted published to true", () => {

@@ -16,6 +16,21 @@ export const RESERVED_SLUGS = new Set([
 export const VALID_PETS = new Set(["caes", "gatos", "ambos"]);
 
 const KEBAB_SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const SAFE_ID_TOKEN_RE = /^[A-Za-z0-9_-]+$/;
+
+function assertOptionalIdToken(value, label) {
+  if (value === undefined) {
+    return "";
+  }
+  if (typeof value !== "string") {
+    throw new Error(`Invalid ${label}: expected a string`);
+  }
+  const trimmed = value.trim();
+  if (trimmed && !SAFE_ID_TOKEN_RE.test(trimmed)) {
+    throw new Error(`Invalid ${label}: contains unsupported characters`);
+  }
+  return trimmed;
+}
 
 /**
  * Checks whether a value is a well-formed HTTPS URL.
@@ -124,6 +139,19 @@ export function validateSiteConfig(site, rootDir) {
     throw new Error("Invalid analytics config: expected an object");
   }
 
+  const pinterestDomainVerify = assertOptionalIdToken(
+    site.pinterestDomainVerify ?? "",
+    "pinterestDomainVerify"
+  );
+  const gaMeasurementId = assertOptionalIdToken(
+    analyticsRaw.gaMeasurementId ?? "",
+    "analytics.gaMeasurementId"
+  );
+  const pinterestTagId = assertOptionalIdToken(
+    analyticsRaw.pinterestTagId ?? "",
+    "analytics.pinterestTagId"
+  );
+
   return {
     siteName,
     tagline,
@@ -133,9 +161,10 @@ export function validateSiteConfig(site, rootDir) {
     affiliateDisclosure,
     favicon,
     defaultOgImage,
+    pinterestDomainVerify,
     analytics: {
-      gaMeasurementId: String(analyticsRaw.gaMeasurementId ?? "").trim(),
-      pinterestTagId: String(analyticsRaw.pinterestTagId ?? "").trim(),
+      gaMeasurementId,
+      pinterestTagId,
     },
   };
 }
