@@ -1,0 +1,138 @@
+[
+  {
+    "slug": "comedouro-lento",
+    "title": "Comedouro Lento: como reduzir a ansiedade na hora da ração",
+    "subtitle": "Ideal para cães que devoram a comida em segundos e acabam tendo engasgos, gases ou estresse pós-refeição.",
+    "metaDescription": "Mini-guia prático do comedouro lento antiansiedade para cães: benefícios reais, ponto de atenção antes de comprar e como adaptar seu pet.",
+    "pet": "caes",
+    "category": "Alimentação",
+    "image": "",
+    "imageAlt": "Cão comendo devagar em um comedouro lento com relevos internos",
+    "benefits": [
+      "Desacelera a refeição e diminui o risco de engasgos e vômitos por comer rápido.",
+      "Estimula o faro e o raciocínio, ajudando a gastar energia mental contra o tédio.",
+      "Base antiderrapante evita que o pote fique deslizando pela casa.",
+      "Material fácil de lavar no dia a dia com água e detergente neutro."
+    ],
+    "honestTip": "Cães braquicefálicos (como Pug, Shih-tzu e Buldogue) têm focinho curto e podem se frustrar com labirintos muito fundos — prefira relevos mais rasos ou tapetes de lamber.",
+    "howToUse": "Nos primeiros 2 dias, coloque apenas metade da porção no comedouro lento para o cão entender o desafio sem desistir. Você também pode intercalar com um pouco de patê ou ração umedecida nos cantos.",
+    "faqs": [
+      {
+        "question": "Serve para ração seca e alimentação úmida?",
+        "answer": "Sim. Modelos com ranhuras contínuas funcionam bem tanto com grãos secos quanto com alimento úmido ou pasta."
+      },
+      {
+        "question": "Qual tamanho escolher?",
+        "answer": "Combine a capacidade em ml com a porção diária do seu cão e confira se o diâmetro permite que ele alcance os cantos confortavelmente."
+      }
+    ],
+    "amazonUrl": "",
+    "relatedSlugs": [
+      "comedouro-elevado",
+      "bebedouro-automatico"
+    ],
+    "published": true
+  },
+  {
+    "slug": "comedouro-elevado",
+    "title": "Comedouro Elevado: mais conforto para coluna, pescoço e articulações",
+    "subtitle": "Ajuda cães e gatos a se alimentarem em uma postura mais natural, sem precisar abaixar tanto a cabeça até o chão.",
+    "metaDescription": "Entenda quando o comedouro elevado faz diferença para cães e gatos, como acertar na altura ideal e o que observar antes de comprar.",
+    "pet": "ambos",
+    "category": "Alimentação",
+    "image": "",
+    "imageAlt": "Pet se alimentando confortavelmente em um comedouro elevado ergonômico",
+    "benefits": [
+      "Melhora a postura cervical durante as refeições, especialmente em pets idosos ou com artrite.",
+      "Reduz a compressão do esôfago e pode diminuir episódios de refluxo após comer.",
+      "Mantém o pote mais protegido de formigas e da poeira do piso.",
+      "Tigelas removíveis em inox facilitam a higienização e não acumulam odores."
+    ],
+    "honestTip": "Para cães de porte grande com histórico de risco de torção gástrica, consulte o veterinário antes de elevar muito o pote. Em gatos, o ideal é uma elevação suave e tigela larga para não encostar os bigodes.",
+    "howToUse": "Meça a altura do chão até o cotovelo ou início do peito do seu pet em pé: a borda do comedouro deve ficar próxima dessa linha, permitindo que ele coma sem curvar o pescoço para baixo nem esticar para cima.",
+    "faqs": [
+      {
+        "question": "Qual material de tigela dura mais?",
+        "answer": "O aço inox é o mais indicado porque não risca fácil, não retém cheiro de ração e é simples de esterilizar."
+      },
+      {
+        "question": "Gatos realmente se adaptam ao pote elevado?",
+        "answer": "Sim, principalmente modelos levemente inclinados (cerca de 15°) e com bordas baixas para evitar fadiga nos bigodes."
+      }
+    ],
+    "amazonUrl": "",
+    "relatedSlugs": [
+      "comedouro-lento",
+      "bebedouro-automatico"
+    ],
+    "published": true
+  },
+  {
+    "slug": "bebedouro-automatico",
+    "title": "Bebedouro Automático: água fresca circulando o dia inteiro sem esquecimento",
+    "subtitle": "Incentiva seu cão ou gato a beber mais água ao manter o fluxo contínuo, filtrado e sempre no nível certo.",
+    "metaDescription": "Como o bebedouro tipo fonte ajuda cães e gatos a beberem mais água fresca, cuidados de limpeza e pontos de atenção antes da compra.",
+    "pet": "ambos",
+    "category": "Hidratação",
+    "image": "",
+    "imageAlt": "Bebedouro automático tipo fonte com água corrente limpa para cães e gatos",
+    "benefits": [
+      "Água em movimento atrai naturalmente gatos e cães que bebem pouca água parada.",
+      "Filtro de carvão ativado retém pelos, poeira e ajuda a evitar gosto ruim.",
+      "Reservatório com boa autonomia traz tranquilidade nos dias de trabalho fora.",
+      "Bombas modernas têm funcionamento silencioso para não assustar pets sensíveis."
+    ],
+    "honestTip": "Bebedouro automático não elimina a limpeza: lave o reservatório e a bomba pelo menos uma vez por semana para não formar limo e confira o custo e disponibilidade dos refis de filtro.",
+    "howToUse": "Nos primeiros dias, mantenha o pote antigo ao lado da fonte ligada para o pet se acostumar com o som suave da água. Posicione longe da caixa de areia e com o fio bem preso atrás do móvel.",
+    "faqs": [
+      {
+        "question": "Gasta muita energia elétrica?",
+        "answer": "Não. A maioria das fontes usa bombas USB de baixíssima potência, com consumo mensal bem reduzido mesmo ligada 24h."
+      },
+      {
+        "question": "Com que frequência trocar o filtro?",
+        "answer": "Em média a cada 2 a 4 semanas, dependendo de quantos pets usam a fonte e da quantidade de pelos no ambiente."
+      }
+    ],
+    "amazonUrl": "",
+    "relatedSlugs": [
+      "comedouro-elevado",
+      "coleira-com-tag"
+    ],
+    "published": true
+  },
+  {
+    "slug": "coleira-com-tag",
+    "title": "Coleira com Tag de Identificação: tranquilidade extra nos passeios e em casa",
+    "subtitle": "Uma camada simples de proteção para que quem encontrar seu pet consiga falar com você na hora.",
+    "metaDescription": "Guia direto sobre coleira com tag de identificação para cães e gatos: o que gravar, cuidados de conforto e segurança no dia a dia.",
+    "pet": "ambos",
+    "category": "Passeio & Segurança",
+    "image": "",
+    "imageAlt": "Coleira confortável com tag de identificação segura para cães e gatos",
+    "benefits": [
+      "Identificação visível acelera o reencontro em portões abertos, viagens ou sustos na rua.",
+      "Modelos leves e bem ajustados não incomodam o pescoço nem puxam o pelo.",
+      "Opção de placa silenciosa ou encaixe firme evita barulho constante ao caminhar.",
+      "Excelente custo-benefício como item básico de segurança mesmo para pets com microchip."
+    ],
+    "honestTip": "Para gatos que circulam pela casa ou quintal, dê preferência a fechos com trava de segurança anti-enforcamento (breakaway). Para cães puxadores, use a coleira com tag só para identificação e prenda a guia no peitoral.",
+    "howToUse": "Ao ajustar, deixe espaço para passar dois dedos confortavelmente entre a coleira e o pescoço do pet. Na plaquinha ou QR Code, priorize o nome do pet e dois telefones com WhatsApp (evite colocar endereço completo).",
+    "faqs": [
+      {
+        "question": "Qual informação é mais importante colocar na tag?",
+        "answer": "Nome do pet e pelo menos um telefone com DDD e WhatsApp atualizado; se couber, uma observação curta como 'uso medicação'."
+      },
+      {
+        "question": "Se meu pet já tem microchip, ainda precisa de tag?",
+        "answer": "Sim. O microchip exige leitor específico em clínica ou abrigo, enquanto a tag permite que qualquer vizinho ligue para você na hora."
+      }
+    ],
+    "amazonUrl": "",
+    "relatedSlugs": [
+      "bebedouro-automatico",
+      "comedouro-lento"
+    ],
+    "published": true
+  }
+]
